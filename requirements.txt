@@ -1,0 +1,5 @@
+anthropic>=0.40
+keyboard>=0.13.5
+pyperclip>=1.9
+pystray>=0.19.5
+pillow>=10.0

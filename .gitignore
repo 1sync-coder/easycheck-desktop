@@ -1,0 +1,7 @@
+.venv/
+.venv-mac/
+build/
+dist/
+__pycache__/
+*.spec
+.requirements-mac-all.txt

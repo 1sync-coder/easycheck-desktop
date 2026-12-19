@@ -1,0 +1,68 @@
+# EasyCheck for Windows and Mac
+
+Highlight text in any app (a Messenger reply, a Facebook post, an email, a Word doc), press
+**Ctrl + Shift + G**, and EasyCheck shows a grammar check.
+
+**Download:** [easycheckapp.com/download](https://easycheckapp.com/download)
+
+- Red strikethrough = removed, green = added, with a short note for each change
+- **Replace** (or Enter) pastes the corrected text over your selection; **Copy** puts it on your clipboard
+- **Style** rewrites the text as polished, professional, casual, concise, friendly or confident
+- **Suggest a reply** answers a message you received
+- **Grammar quiz** (Pro and Team): five quick questions, and a wrong answer shows the right one and why
+- Works with English, Tagalog and Taglish, and never translates your text
+- Runs quietly in the Windows system tray or the Mac menu bar (green check icon)
+
+This repository is the desktop app. It needs an EasyCheck account: corrections, plans and
+limits are handled by the EasyCheck service, which isn't part of this repository.
+
+## Privacy
+
+- The text you check goes to the EasyCheck service, which passes it to Anthropic's Claude to correct it.
+  Neither the text nor the correction is stored.
+- The app holds no secret keys. `service_config.json` contains only public addresses and
+  Supabase's public ("publishable") key.
+- Your sign-in is encrypted for your Windows user, or kept in the Mac Keychain.
+- EasyCheck copies the selection through the clipboard and then puts your previous clipboard text back.
+  Anything that isn't text on the clipboard (such as a copied image) is replaced.
+
+## Settings
+
+Click the green icon. Changes take effect at once.
+
+- **Account:** sign in to see your plan, corrections left and reset date
+- **Preferred writing style:** what the shortcut uses every time
+- **Shortcut:** click it, then press the new keys
+- **Start when Windows starts** / **Start when you sign in to your computer** (Mac)
+
+## Build it yourself
+
+**Windows** (Python 3.10+ and [Inno Setup](https://jrsoftware.org/isinfo.php) 6.3+):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File build.ps1
+```
+
+**Mac** (Python 3.10+ from python.org):
+
+```bash
+bash build-mac.sh
+```
+
+**Tests:** `python -m unittest discover -s tests`
+
+The GitHub Actions workflow builds the Windows installer on every push and attaches it to
+each release tag (`v1.0.1` and so on).
+
+## Notes
+
+- If the shortcut does nothing inside a program that runs as Administrator, run EasyCheck as Administrator too.
+- On a Mac, allow EasyCheck under System Settings > Privacy & Security > **Accessibility**,
+  or the shortcut and copy/paste won't work.
+- Builds aren't code-signed yet, so Windows SmartScreen and macOS warn the first time.
+  On Windows click **More info → Run anyway**; on a Mac use **Open Anyway** in Privacy & Security.
+- Installed apps only accept updates whose signature matches the publisher in `service_config.json`.
+
+## License
+
+[MIT](LICENSE)
