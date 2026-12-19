@@ -65,4 +65,8 @@ each release tag (`v1.0.1` and so on).
 
 ## License
 
-[MIT](LICENSE)
+The code is under the [MIT license](LICENSE).
+
+**Trademarks:** "EasyCheck" and the EasyCheck logo are trademarks and are not covered by the
+MIT license. You may build and change this code, but a copy you share must not be called
+EasyCheck or use the EasyCheck logo, and must not suggest that it comes from EasyCheck.
