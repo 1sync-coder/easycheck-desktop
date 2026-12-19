@@ -1,0 +1,18 @@
+EasyCheck and your privacy
+
+EasyCheck sends text only when you ask it to: when you highlight text and press the
+EasyCheck shortcut, or click a button such as Style or Suggest a reply.
+
+- That text goes to the EasyCheck service (api.easycheckapp.com), which passes it to
+  Anthropic's Claude to correct it. Neither the text nor the correction is stored.
+- To sign in, your email and password go to EasyCheck's sign-in service (Supabase).
+  Your sign-in is then kept encrypted for your Windows user on this PC.
+- EasyCheck checks for new versions at api.easycheckapp.com once a day. That check sends
+  no personal information.
+- EasyCheck doesn't send anything else, and doesn't run in the background beyond waiting
+  for its shortcut.
+
+Full privacy policy: https://easycheckapp.com/privacy
+
+To stop EasyCheck sending anything, quit it from its tray icon, or uninstall it from
+Settings > Apps.

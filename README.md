@@ -63,6 +63,23 @@ each release tag (`v1.0.1` and so on).
   On Windows click **More info → Run anyway**; on a Mac use **Open Anyway** in Privacy & Security.
 - Installed apps only accept updates whose signature matches the publisher in `service_config.json`.
 
+## Code signing policy
+
+Windows releases are to be signed with free code signing provided by
+[SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org)
+(application pending; until then, releases are unsigned).
+
+- Every signed file is built by this repository's [GitHub Actions workflow](.github/workflows/build.yml)
+  from the source code here, and each release is approved by hand before it's signed.
+- Committers and reviewers: [@1sync-coder](https://github.com/1sync-coder)
+- Approvers: [@1sync-coder](https://github.com/1sync-coder)
+- Changes from anyone else come as pull requests and are reviewed before they're merged.
+
+**Privacy policy:** EasyCheck sends text to the EasyCheck service only when you press its shortcut
+or one of its buttons. See [PRIVACY.txt](PRIVACY.txt), which the installer shows before
+installing, and the full [privacy policy](https://easycheckapp.com/privacy). The service uses
+Anthropic's Claude to correct text and Supabase for sign-in.
+
 ## License
 
 The code is under the [MIT license](LICENSE).

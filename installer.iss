@@ -21,6 +21,10 @@ SetupIconFile=icon.ico
 UninstallDisplayIcon={app}\EasyCheck.exe
 WizardStyle=modern
 CloseApplications=force
+; Shown before installing: what EasyCheck sends, and where.
+InfoBeforeFile=PRIVACY.txt
+AppPublisherURL=https://easycheckapp.com
+AppSupportURL=https://github.com/1sync-coder/easycheck-desktop
 
 [Files]
 Source: "dist\EasyCheck.exe"; DestDir: "{app}"; Flags: ignoreversion
